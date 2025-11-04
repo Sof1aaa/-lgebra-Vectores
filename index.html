@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Matrices</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Calculadora de Matrices</h1>
+
+    <div id="menu" class="menu">
+      <button onclick="seleccionarOperacion('multiplicacion')">Multiplicación de matrices</button>
+      <button onclick="seleccionarOperacion('sumaResta')">Suma / Resta de matrices</button>
+      <button onclick="seleccionarOperacion('determinante')">Determinante</button>
+      <button onclick="seleccionarOperacion('inversa')">Matriz inversa</button>
+      <button onclick="seleccionarOperacion('gaussJordan')">Método de Gauss-Jordan</button>
+      <button onclick="seleccionarOperacion('transpuesta')">Matriz transpuesta</button>
+      <button onclick="seleccionarOperacion('metodoInversa')">Método de matriz inversa</button>
+    </div>
+
+    <div id="formulario"></div>
+    <div id="matrices"></div>
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
